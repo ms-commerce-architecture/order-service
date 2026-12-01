@@ -72,7 +72,7 @@ public class OrderService {
             );
         }
 
-        eventPublisher.publishOrderCreated(order);
+
         return orderMapper.toOrderResponse(saveOrder);
 
     }
